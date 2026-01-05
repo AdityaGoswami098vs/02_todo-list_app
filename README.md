@@ -1,0 +1,1 @@
+this is the day 2 of 100 days of code and today I build a todo list app, just building basic JS projects. than advance JS, than basic react to advance react to building real world React website, at least making 20 React Website before moving to Backend.
